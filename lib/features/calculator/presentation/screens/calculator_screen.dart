@@ -1,8 +1,8 @@
-import 'package:calculator_app/features/calculator/presentation/bloc/calculator_bloc.dart';
-import 'package:calculator_app/features/calculator/presentation/bloc/calculator_event.dart';
-import 'package:calculator_app/features/calculator/presentation/bloc/calculator_state.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import '../bloc/calculator_bloc.dart';
+import '../bloc/calculator_event.dart';
+import '../bloc/calculator_state.dart';
 
 class CalculatorScreen extends StatelessWidget {
   const CalculatorScreen({super.key});

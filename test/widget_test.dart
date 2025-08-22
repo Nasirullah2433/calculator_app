@@ -9,7 +9,7 @@ void main() {
     final performCalculation = PerformCalculation(repository);
 
     // Build our app with dependency
-    await tester.pumpWidget(MyApp(performCalculation: performCalculation));
+    await tester.pumpWidget(MyApp());
 
     // Example check (yahan tum apne calculator ke hisaab se update karna)
     expect(find.text('0'), findsAtLeastNWidgets(1));
